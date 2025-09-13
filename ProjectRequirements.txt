@@ -1,0 +1,28 @@
+Doctor Dashboard
+
+	Home Page
+		Upcoming appointments
+		other online doctors
+		Appointment Requests
+	Chat
+		Doctors chat
+		Patients chat
+	Schedule
+		Long date wise
+	Patients Database
+		Patient info
+		Prescription for patients(Date,time,medicine information)
+
+Patients Database
+	Home Page
+		Appointments/ Appointment History
+		Request an appointment(time,date,note)
+		Doctor's Online status
+	Prescription
+		Notifications
+
+
+Patient will have a QR code with information about prescription to show the pharmacy inorder to get all the information about the medicines
+	
+					
+	
